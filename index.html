@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "energy-yellow": "#fbbf24",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Lexend', sans-serif; }
+        .glass-effect { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(8px); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur-md px-6 py-4 lg:px-20">
+<div class="mx-auto flex max-w-7xl items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">beach_access</span>
+</div>
+<h2 class="text-xl font-extrabold tracking-tight text-slate-900">SAND<span class="text-primary">ARENA</span></h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#sobre">Sobre</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#esportes">Esportes</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="estrutura.html">Estrutura</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#galeria">Galeria</a>
+</nav>
+<div class="flex items-center gap-4">
+<a href="agendamento.html" class="hidden sm:flex h-11 items-center justify-center rounded-xl bg-primary px-6 text-sm font-bold text-white shadow-lg shadow-primary/25 hover:bg-primary/90 transition-all">
+                        Reservar Agora
+                    </a>
+<button class="md:hidden text-slate-900">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative flex flex-col items-center justify-center overflow-hidden bg-slate-900 py-20 lg:py-32">
+<div class="absolute inset-0 opacity-40">
+<div class="h-full w-full bg-cover bg-center" data-alt="High-energy action shot of people playing beach tennis on a sunny day" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBmzM9k9WQKU06ESgsDtWaQimpVwcpEBXbVpP_T0Lizvd3z1c6_mRFBMPXNe_jnWixP0Fy6J46y98LmnPLLVpzZ0u2QxYF-BpNUBNANLktJSyxUzycedNdowCGbl88HajiQgztGcPgaspQ9LMX7IdPa5UqPWhXig6oXe-TniLSp6ywPzKPhMj_xI6pRjmGi-tXu7dgfasbpSBm-F-EZLiA4cw0ktG5PpSPaHET9nje36qqjr64lasEMNd0amR9xyp_GHRKExH4jS9L1");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent"></div>
+</div>
+<div class="relative z-10 mx-auto max-w-5xl px-6 text-center">
+<span class="mb-4 inline-block rounded-full bg-energy-yellow px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-slate-900">A Arena #1 da Cidade</span>
+<h1 class="mb-6 text-4xl font-black leading-[1.1] text-white md:text-6xl lg:text-7xl">
+                    Onde o Esporte e a <br/><span class="text-primary">Praia se Encontram</span>
+</h1>
+<p class="mx-auto mb-10 max-w-2xl text-lg text-slate-300 md:text-xl">
+                    Sinta a energia da areia premium em uma estrutura de alto nível. Beach Tennis, Futevôlei e Vôlei de Praia em um só lugar.
+                </p>
+<div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
+<a href="agendamento.html" class="w-full sm:w-auto flex h-14 min-w-[200px] items-center justify-center rounded-xl bg-primary text-lg font-bold text-white shadow-xl shadow-primary/30 hover:scale-105 transition-transform">
+                        Reservar Agora
+                    </a>
+<a href="planos.html" class="w-full sm:w-auto flex h-14 min-w-[200px] items-center justify-center rounded-xl border-2 border-white/20 bg-white/10 text-lg font-bold text-white backdrop-blur-sm hover:bg-white/20 transition-colors">
+                        Ver Planos
+                    </a>
+</div>
+</div>
+</section>
+<!-- Variety of Sports Section -->
+<section class="bg-white py-24" id="sobre">
+<div class="mx-auto max-w-7xl px-6">
+<div class="grid gap-16 lg:grid-cols-2 lg:items-center">
+<div class="relative order-2 lg:order-1">
+<div class="aspect-square overflow-hidden rounded-3xl">
+<img class="h-full w-full object-cover" data-alt="Athletes playing different sand sports in a vibrant arena" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFmUUyNJUL7hs_5TSvMqcBDvXAwo5a_cLRZ2ADkpRvT173l5m8TuSIMg22SU8BtQprgcHQUay5C-VxcMgCRj2qcGaQVAUeB_wLq_x58zQETWtH9DVjP5XcpeOdTkmscW6griD88RzeMFXyRup_uZIDRTX_rsrLGItUUBD2t-WVek-BG80kSoKM68KMXz2zrMGrFycnT_s8QFzGsPz8H-0sYv_1oT9_T6LxVAEPXzqTmSIiXnu5vmmUZmlbgk-OoioHfyDSJEAsQ0vM"/>
+</div>
+<div class="absolute -bottom-6 -right-6 h-48 w-48 rounded-2xl bg-primary p-6 shadow-2xl md:h-64 md:w-64">
+<div class="flex h-full flex-col justify-center text-white">
+<span class="material-symbols-outlined text-4xl font-bold">event_available</span>
+<h3 class="mt-4 text-xl font-black leading-tight">Reserva em 1 Minuto</h3>
+<p class="mt-2 text-sm font-medium opacity-80">Online ou WhatsApp. Rápido e prático.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-6 order-1 lg:order-2">
+<div class="flex items-center gap-2 text-primary">
+<div class="h-px w-8 bg-primary"></div>
+<span class="text-sm font-bold uppercase tracking-wider">Múltiplas Modalidades</span>
+</div>
+<h2 class="text-4xl font-extrabold text-slate-900 md:text-5xl">Sua diversão completa na areia.</h2>
+<p class="text-lg leading-relaxed text-slate-600">
+                            Explore nossa variedade de esportes para todos os níveis. Da adrenalina do Beach Tennis ao condicionamento do Treinamento Funcional.
+                        </p>
+<div class="grid gap-4 sm:grid-cols-2">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">sports_tennis</span>
+<div>
+<h4 class="font-bold">Beach Tennis &amp; Vôlei</h4>
+<p class="text-sm text-slate-500">Quadras profissionais e aulas para iniciantes.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">fitness_center</span>
+<div>
+<h4 class="font-bold">Futevôlei &amp; Funcional</h4>
+<p class="text-sm text-slate-500">Alta intensidade e treinos personalizados.</p>
+</div>
+</div>
+</div>
+<div class="mt-4 flex flex-col gap-3 sm:flex-row">
+<a href="agendamento.html" class="flex items-center justify-center gap-2 rounded-xl bg-primary px-8 py-4 font-bold text-white transition-all hover:bg-primary/90">
+<span class="material-symbols-outlined">calendar_today</span>
+                                Reservar Online
+                            </a>
+<a href="https://wa.me/5511999990000" target="_blank" class="flex items-center justify-center gap-2 rounded-xl border-2 border-[#25D366] px-8 py-4 font-bold text-[#25D366] transition-all hover:bg-[#25D366] hover:text-white">
+<span class="material-symbols-outlined text-xl">chat</span>
+                                via WhatsApp
+                            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sports Cards -->
+<section class="bg-slate-50 py-24" id="esportes">
+<div class="mx-auto max-w-7xl px-6">
+<div class="mb-16 text-center">
+<h2 class="text-3xl font-black text-slate-900 md:text-5xl">Escolha seu Esporte</h2>
+<p class="mt-4 text-slate-600">Quadras profissionais para todas as modalidades de areia.</p>
+</div>
+<div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+<div class="group relative overflow-hidden rounded-3xl bg-white shadow-xl transition-all hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Athletic person playing Beach Tennis with a paddle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnhDU8aKQRA5eWuDfoMKs-Otb2w2M6PBcWmntoTzgDYfdz1ilR5b9lnlJUJhgfY75zOd6MRFpkGxBNSbYbNzDu2Sb85ZllWvq_AbyMexAOJqffhuYObWtEGowKBXypARlceGGN6EraHkxLujGzM0BjOpvYYJbQ1J4wgPgVRRs-ojGXnnLnUAp4kRz5tTWyXVhWtFEa-chN-bXzUXRSQGdE-Pq1Xlpz6OdcOmnv2yGvwiJZWMX8y91El0mEz6cqPDJ1F9vvxqEz-lXl"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">
+<h3 class="text-xl font-bold text-white">Beach Tennis</h3>
+<p class="mt-2 text-xs text-slate-200">A modalidade que mais cresce com 6 quadras exclusivas.</p>
+<a href="quadras.html" class="mt-4 flex items-center gap-2 text-xs font-bold text-primary">
+                                Saber mais <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-3xl bg-white shadow-xl transition-all hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Volleyball action shot over the net on sand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF3GzeFIDjlsUbflCPsmqtsJ7diTkax379ohOt1RPtd2x31f4lRkxbmWqmy9AVsFo8caiKUi5baTOKmLkkW7G0QwWcFlLo2ksQE6HzhDnaHrc5PmPzTBtC9XLbtLyXid89i0-hjOPQAbL-ZrOOWm1kOMxwLs47X1YbwzKaW_rhEtdJPQSspSdS_kYSYvgnTDKIgeb8Lk-eFhw7t3Iv6KE221gT34Mt9Zo0NyMY8xyJsD1qt3EPFdrgUNE8lIU_flvKSuqoHEzuT2Jr"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">
+<h3 class="text-xl font-bold text-white">Vôlei de Praia</h3>
+<p class="mt-2 text-xs text-slate-200">A clássica experiência olímpica em nossas quadras centrais.</p>
+<a href="quadras.html" class="mt-4 flex items-center gap-2 text-xs font-bold text-primary">
+                                Saber mais <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-3xl bg-white shadow-xl transition-all hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Footballers playing footvolley on a beach court" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeEQyo4VOWtQ0hNwcqQDqcgQ7DmCM7jGupbgM9WVIBP5014ny-1xtDzXQtQkwtrL8lkgZ_ASYNbIuh6V_FPD9fAotPb_2OpC4LUJOK7sXAuYEa42O72_BQyYNMGnnrLAyUDJlybLdJ2sZM6bM_MnES9KOqHnNIevLY5Uod2NzDcx9TKW_H1mpYUeh36dxNWahCxt-yZdMQQp3U8hAVayFPbyn33Lqy7NTvncgZ5S_waPAEyCEwlvYyAwxId2njMy9v7qI-v2jDoMys"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">
+<h3 class="text-xl font-bold text-white">Futevôlei</h3>
+<p class="mt-2 text-xs text-slate-200">Redes com altura oficial e espaço amplo para manobras.</p>
+<a href="quadras.html" class="mt-4 flex items-center gap-2 text-xs font-bold text-primary">
+                                Saber mais <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-3xl bg-white shadow-xl transition-all hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Athletic training session on sand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmzM9k9WQKU06ESgsDtWaQimpVwcpEBXbVpP_T0Lizvd3z1c6_mRFBMPXNe_jnWixP0Fy6J46y98LmnPLLVpzZ0u2QxYF-BpNUBNANLktJSyxUzycedNdowCGbl88HajiQgztGcPgaspQ9LMX7IdPa5UqPWhXig6oXe-TniLSp6ywPzKPhMj_xI6pRjmGi-tXu7dgfasbpSBm-F-EZLiA4cw0ktG5PpSPaHET9nje36qqjr64lasEMNd0amR9xyp_GHRKExH4jS9L1"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">
+<h3 class="text-xl font-bold text-white">Treino Funcional</h3>
+<p class="mt-2 text-xs text-slate-200">Alta intensidade e treinos focados em performance na areia.</p>
+<a href="quadras.html" class="mt-4 flex items-center gap-2 text-xs font-bold text-primary">
+                                Saber mais <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Amenities -->
+<section class="bg-white py-24" id="amenidades">
+<div class="mx-auto max-w-7xl px-6">
+<div class="flex flex-col items-center justify-between gap-8 md:flex-row md:items-end">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-black text-slate-900">Muito além da quadra.</h2>
+<p class="mt-4 text-slate-600">Oferecemos toda a conveniência para você e sua família aproveitarem o dia inteiro conosco.</p>
+</div>
+<a href="estrutura.html" class="rounded-xl border-2 border-primary px-8 py-3 font-bold text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-all">Ver Estrutura Completa</a>
+</div>
+<div class="mt-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+<div class="flex flex-col gap-4 p-6 rounded-2xl bg-slate-50">
+<div class="flex h-14 w-14 items-center justify-center rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">light_mode</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900">Iluminação Noturna</h3>
+<p class="text-slate-600">Refletores de LED de última geração com zero sombra para jogos noturnos épicos.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 rounded-2xl bg-slate-50">
+<div class="flex h-14 w-14 items-center justify-center rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">sports_bar</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900">Bar &amp; Lounge</h3>
+<p class="text-slate-600">Drinks refrescantes, cerveja gelada e um cardápio saudável para o pós-jogo.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 rounded-2xl bg-slate-50">
+<div class="flex h-14 w-14 items-center justify-center rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">shower</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900">Vestiários Premium</h3>
+<p class="text-slate-600">Duchas quentes, armários individuais e higiene impecável para sua rotina.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- How to Book Guide -->
+<section class="bg-slate-900 py-24 text-white">
+<div class="mx-auto max-w-7xl px-6">
+<div class="mb-20 text-center">
+<h2 class="text-3xl font-black md:text-5xl">Como Reservar sua Quadra</h2>
+<p class="mt-4 text-slate-400">Rápido, simples e 100% digital.</p>
+</div>
+<div class="grid gap-12 lg:grid-cols-3">
+<div class="relative flex flex-col items-center text-center">
+<div class="mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-primary text-3xl font-black">1</div>
+<h3 class="text-xl font-bold">Escolha o Horário</h3>
+<p class="mt-3 text-slate-400 px-4">Acesse nosso app ou site e verifique a disponibilidade em tempo real.</p>
+<div class="absolute right-0 top-10 hidden w-full translate-x-1/2 border-t-2 border-dashed border-white/10 lg:block"></div>
+</div>
+<div class="relative flex flex-col items-center text-center">
+<div class="mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-primary text-3xl font-black">2</div>
+<h3 class="text-xl font-bold">Selecione o Plano</h3>
+<p class="mt-3 text-slate-400 px-4">Reserve uma hora avulsa ou aproveite os descontos dos nossos planos mensais.</p>
+<div class="absolute right-0 top-10 hidden w-full translate-x-1/2 border-t-2 border-dashed border-white/10 lg:block"></div>
+</div>
+<div class="relative flex flex-col items-center text-center">
+<div class="mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-primary text-3xl font-black">3</div>
+<h3 class="text-xl font-bold">Partiu Areia!</h3>
+<p class="mt-3 text-slate-400 px-4">Confirmação instantânea por SMS/Email. É só chegar e jogar.</p>
+</div>
+</div>
+<div class="mt-16 flex justify-center">
+<a href="agendamento.html" class="flex items-center gap-3 rounded-2xl bg-energy-yellow px-10 py-5 text-lg font-black text-slate-900 shadow-2xl hover:scale-105 transition-all">
+<span class="material-symbols-outlined">calendar_month</span>
+                        FAZER RESERVA AGORA
+                    </a>
+</div>
+</div>
+</section>
+<!-- Image Gallery Section -->
+<section class="py-24 bg-white" id="galeria">
+<div class="mx-auto max-w-7xl px-6">
+<div class="mb-12 text-center">
+<h2 class="text-3xl font-black text-slate-900 md:text-4xl">#SandArenaLife</h2>
+<p class="text-slate-600 mt-2">Confira o clima da nossa arena nas redes sociais.</p>
+</div>
+<div class="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+<div class="aspect-square overflow-hidden rounded-2xl">
+<img class="h-full w-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Beach tennis court action" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFmUUyNJUL7hs_5TSvMqcBDvXAwo5a_cLRZ2ADkpRvT173l5m8TuSIMg22SU8BtQprgcHQUay5C-VxcMgCRj2qcGaQVAUeB_wLq_x58zQETWtH9DVjP5XcpeOdTkmscW6griD88RzeMFXyRup_uZIDRTX_rsrLGItUUBD2t-WVek-BG80kSoKM68KMXz2zrMGrFycnT_s8QFzGsPz8H-0sYv_1oT9_T6LxVAEPXzqTmSIiXnu5vmmUZmlbgk-OoioHfyDSJEAsQ0vM"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl">
+<img class="h-full w-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Refreshing cocktail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_1eV9SPYApOnlr0XVCkSr-KC12_BNXuIST5ApG0LsEwNy5bSOocy8m6N8UfFMSeo7VJ1ORL0S91mE46kaVrMd8CrzAEwhMuoNmYsq5een-7-UIyHhO38AwF36iyg5g1PYOS36Rx488198Xm3sbQT4T83aXH8UOZ2sOLddQ07nVOH9hYD6A0IpB_5FbaXhPUBtLwgfQgJsprYNqN3Nh-ToW2lU-tZi_5uhloSvGNbFiVqOhQFX7lIWMbb9mfKIyAsMmuGG6sWEfoq8"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl">
+<img class="h-full w-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Athletes celebrating" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASGVbTKBYZ3ySH4D_ZGXvcaYelwP6qXRzddoNVDchLHNxyT8vi3oXk8R_w0rcIy50twUJNymd_9qEdXJfT2xHCCg0G3YQ2Y9tpFJkcwqDLIFxWXwfE99T805mDMMmSZ5ldpz0whMjZV4clrpNOJfzysLq0HBTCXCm-jKqfzhj_yDPrJP-Q6k6xygbaaFiQaXe8Zo7mnE_1_5oFUcqYfCRYCplIr6FZgS9KRw8GV7sk-COwXwNHDLbmFC4PQ_shwjGVYet6SrOckFtk"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl">
+<img class="h-full w-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Night game arena" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqiGqqEskHVHeINwj0sB8JEw_iR9U-pat7dWNszY-UI8DeRi1ztuVn4-HzsQ8Yn6lNkWSYRQ6V9TGYNqCdvWqYS5jYsvWjMt1PNCDO2nIxQRLSSpo1EKYTA3yZOlyx8828sxgg9DvvkQK-jpGxjGL92l7RWM4zAS8NniZ8FM5jjDP_M8pCtk94_1mqBw51WAZJGE-loos80B5TjgpLj3Ppnyq3ukvoSdevrPZhjWkJyYFfvP0wZ1fsk4kxL8Nao-W4Xso74wV-e-MK"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl">
+<img class="h-full w-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Sand court close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFmUUyNJUL7hs_5TSvMqcBDvXAwo5a_cLRZ2ADkpRvT173l5m8TuSIMg22SU8BtQprgcHQUay5C-VxcMgCRj2qcGaQVAUeB_wLq_x58zQETWtH9DVjP5XcpeOdTkmscW6griD88RzeMFXyRup_uZIDRTX_rsrLGItUUBD2t-WVek-BG80kSoKM68KMXz2zrMGrFycnT_s8QFzGsPz8H-0sYv_1oT9_T6LxVAEPXzqTmSIiXnu5vmmUZmlbgk-OoioHfyDSJEAsQ0vM"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl">
+<img class="h-full w-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Vibrant workout session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmzM9k9WQKU06ESgsDtWaQimpVwcpEBXbVpP_T0Lizvd3z1c6_mRFBMPXNe_jnWixP0Fy6J46y98LmnPLLVpzZ0u2QxYF-BpNUBNANLktJSyxUzycedNdowCGbl88HajiQgztGcPgaspQ9LMX7IdPa5UqPWhXig6oXe-TniLSp6ywPzKPhMj_xI6pRjmGi-tXu7dgfasbpSBm-F-EZLiA4cw0ktG5PpSPaHET9nje36qqjr64lasEMNd0amR9xyp_GHRKExH4jS9L1"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl">
+<img class="h-full w-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Friends playing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASGVbTKBYZ3ySH4D_ZGXvcaYelwP6qXRzddoNVDchLHNxyT8vi3oXk8R_w0rcIy50twUJNymd_9qEdXJfT2xHCCg0G3YQ2Y9tpFJkcwqDLIFxWXwfE99T805mDMMmSZ5ldpz0whMjZV4clrpNOJfzysLq0HBTCXCm-jKqfzhj_yDPrJP-Q6k6xygbaaFiQaXe8Zo7mnE_1_5oFUcqYfCRYCplIr6FZgS9KRw8GV7sk-COwXwNHDLbmFC4PQ_shwjGVYet6SrOckFtk"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl">
+<img class="h-full w-full object-cover hover:scale-110 transition-transform duration-500" data-alt="Arena at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnhDU8aKQRA5eWuDfoMKs-Otb2w2M6PBcWmntoTzgDYfdz1ilR5b9lnlJUJhgfY75zOd6MRFpkGxBNSbYbNzDu2Sb85ZllWvq_AbyMexAOJqffhuYObWtEGowKBXypARlceGGN6EraHkxLujGzM0BjOpvYYJbQ1J4wgPgVRRs-ojGXnnLnUAp4kRz5tTWyXVhWtFEa-chN-bXzUXRSQGdE-Pq1Xlpz6OdcOmnv2yGvwiJZWMX8y91El0mEz6cqPDJ1F9vvxqEz-lXl"/>
+</div>
+</div>
+<div class="mt-12 flex justify-center">
+<button class="rounded-xl border-2 border-primary px-10 py-4 font-bold text-primary hover:bg-primary hover:text-white transition-all">
+                        Ver mais fotos
+                    </button>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-primary/5 py-24">
+<div class="mx-auto max-w-7xl px-6">
+<div class="mb-16 text-center">
+<h2 class="text-3xl font-black text-slate-900">O que dizem os atletas</h2>
+</div>
+<div class="grid gap-8 md:grid-cols-3">
+<div class="rounded-3xl bg-white p-8 shadow-sm">
+<div class="mb-4 flex gap-1 text-energy-yellow">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="italic text-slate-600">"A melhor areia que já joguei. Não esquenta e é super leve, perfeita para quem joga Beach Tennis todo dia."</p>
+<div class="mt-6 flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-slate-200"></div>
+<div>
+<h4 class="font-bold">Ricardo Silva</h4>
+<p class="text-xs text-slate-400">Atleta Amador</p>
+</div>
+</div>
+</div>
+<div class="rounded-3xl bg-white p-8 shadow-sm">
+<div class="mb-4 flex gap-1 text-energy-yellow">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="italic text-slate-600">"Estrutura impecável. O bar tem os melhores drinks pós-treino e os vestiários são muito limpos."</p>
+<div class="mt-6 flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-slate-200"></div>
+<div>
+<h4 class="font-bold">Mariana Costa</h4>
+<p class="text-xs text-slate-400">Praticante de Futevôlei</p>
+</div>
+</div>
+</div>
+<div class="rounded-3xl bg-white p-8 shadow-sm">
+<div class="mb-4 flex gap-1 text-energy-yellow">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="italic text-slate-600">"O sistema de reserva online funciona muito bem. Facilita demais para fechar o jogo com a galera no fim de semana."</p>
+<div class="mt-6 flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-slate-200"></div>
+<div>
+<h4 class="font-bold">Lucas Mendes</h4>
+<p class="text-xs text-slate-400">Mensalista</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="bg-white py-24" id="onde-estamos">
+<div class="mx-auto max-w-7xl px-6">
+<div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+<div>
+<h2 class="text-4xl font-black text-slate-900">Onde Estamos</h2>
+<div class="mt-8 space-y-6">
+<div class="flex items-start gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="text-lg font-bold">Endereço</h4>
+<p class="text-slate-600">Av. do Esporte, 1000 - Arena de Esportes de Areia<br/>Vila Olímpica, Cidade Exemplar</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<h4 class="text-lg font-bold">Horário de Funcionamento</h4>
+<p class="text-slate-600">Segunda a Sexta: 07h às 23h<br/>Sábados e Domingos: 08h às 20h</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined">contact_phone</span>
+</div>
+<div>
+<h4 class="text-lg font-bold">Contato Direto</h4>
+<p class="text-slate-600">WhatsApp: (11) 99999-0000<br/>Telefone: (11) 3333-4444<br/>Email: contato@sandarena.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[400px] overflow-hidden rounded-3xl bg-slate-200 shadow-inner">
+<img class="h-full w-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Map showing the location of Sand Arena" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqiGqqEskHVHeINwj0sB8JEw_iR9U-pat7dWNszY-UI8DeRi1ztuVn4-HzsQ8Yn6lNkWSYRQ6V9TGYNqCdvWqYS5jYsvWjMt1PNCDO2nIxQRLSSpo1EKYTA3yZOlyx8828sxgg9DvvkQK-jpGxjGL92l7RWM4zAS8NniZ8FM5jjDP_M8pCtk94_1mqBw51WAZJGE-loos80B5TjgpLj3Ppnyq3ukvoSdevrPZhjWkJyYFfvP0wZ1fsk4kxL8Nao-W4Xso74wV-e-MK"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-900 pt-20 pb-10 text-white">
+<div class="mx-auto max-w-7xl px-6">
+<div class="grid gap-12 lg:grid-cols-4">
+<div class="col-span-2">
+<div class="flex items-center gap-2">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">beach_access</span>
+</div>
+<h2 class="text-2xl font-extrabold tracking-tight">SAND<span class="text-primary">ARENA</span></h2>
+</div>
+<p class="mt-6 max-w-sm text-slate-400 leading-relaxed">
+                            Transformando a experiência de esportes de areia com infraestrutura profissional e uma comunidade vibrante de atletas.
+                        </p>
+<div class="mt-8 flex gap-4">
+<a class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-primary transition-colors" href="https://instagram.com" target="_blank">
+<span class="material-symbols-outlined text-xl">camera</span>
+</a>
+<a class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-primary transition-colors" href="https://wa.me/5511999990000" target="_blank">
+<span class="material-symbols-outlined text-xl">chat</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-bold">Navegação</h4>
+<ul class="mt-6 space-y-4 text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="index.html">Início</a></li>
+<li><a class="hover:text-primary transition-colors" href="quadras.html">Quadras</a></li>
+<li><a class="hover:text-primary transition-colors" href="planos.html">Planos e Preços</a></li>
+<li><a class="hover:text-primary transition-colors" href="eventos.html">Eventos</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold">Contato</h4>
+<ul class="mt-6 space-y-4 text-slate-400">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">location_on</span>
+                                Av. do Esporte, 1000 - Arena
+                            </li>
+<li class="flex items-center gap-3">
+<a href="https://wa.me/5511999990000" target="_blank" class="flex items-center gap-3 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-sm">phone</span>
+                                (11) 99999-0000
+                                </a>
+                            </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">mail</span>
+                                contato@sandarena.com
+                            </li>
+</ul>
+</div>
+</div>
+<div class="mt-20 border-t border-white/10 pt-10 text-center text-sm text-slate-500">
+<p>© 2024 Sand Arena. Todos os direitos reservados.</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
